@@ -1,0 +1,17 @@
+C:\Users\Nicolas\Downloads\Spring\src\main\java\com\example\school\controller\EstudianteController.java
+C:\Users\Nicolas\Downloads\Spring\src\main\java\com\example\school\repository\EstudianteRepository.java
+C:\Users\Nicolas\Downloads\Spring\src\main\java\com\example\school\service\CursoService.java
+C:\Users\Nicolas\Downloads\Spring\src\main\java\com\example\school\model\Curso.java
+C:\Users\Nicolas\Downloads\Spring\src\main\java\com\example\school\model\Profesor.java
+C:\Users\Nicolas\Downloads\Spring\src\main\java\com\example\school\repository\CursoRepository.java
+C:\Users\Nicolas\Downloads\Spring\src\main\java\com\example\school\dto\CreateStudentRequest.java
+C:\Users\Nicolas\Downloads\Spring\src\main\java\com\example\school\controller\CursoController.java
+C:\Users\Nicolas\Downloads\Spring\src\main\java\com\example\school\service\EstudianteService.java
+C:\Users\Nicolas\Downloads\Spring\src\main\java\com\example\school\dto\CreateCourseRequest.java
+C:\Users\Nicolas\Downloads\Spring\src\main\java\com\example\school\SchoolApiApplication.java
+C:\Users\Nicolas\Downloads\Spring\src\main\java\com\example\school\service\ProfesorService.java
+C:\Users\Nicolas\Downloads\Spring\src\main\java\com\example\school\controller\ProfesorController.java
+C:\Users\Nicolas\Downloads\Spring\src\main\java\com\example\school\model\Estudiante.java
+C:\Users\Nicolas\Downloads\Spring\src\main\java\com\example\school\repository\ProfesorRepository.java
+C:\Users\Nicolas\Downloads\Spring\src\main\java\com\example\school\dto\AssignStudentsRequest.java
+C:\Users\Nicolas\Downloads\Spring\src\main\java\com\example\school\dto\CreateProfessorRequest.java
